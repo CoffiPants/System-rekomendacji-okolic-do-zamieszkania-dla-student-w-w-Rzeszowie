@@ -88,9 +88,7 @@ sequenceDiagram
 ```mermaid
 graph TD
     A[data/raw/*.json & config/*.json] -->|scripts/prepare_data.py| B[data/processed/*.json]
-    B -->|scripts/check_data.py| C{Audyt jakości PASS?}
-    C -->|Nie| D[data/test/quality-report.json]
-    C -->|Tak| E[Warstwa Logiki Python]
+    B --> E[Warstwa Logiki Python]
     F[Streamlit UI: Uczelnia, Wagi 1-3, Limit czasu R3] --> E
     E -->|1. Walidacja parametrów| G{Dane poprawne?}
     G -->|Nie| H[Komunikat VALIDATION_ERROR w UI]
