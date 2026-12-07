@@ -42,12 +42,12 @@
 ---
 
 ## Część 4: Testy, wydajność i podsumowanie 
-- **Testy automatyczne:** Pokazanie uruchomienia zestawu testów jednostkowych i integracyjnych:
+- **Uruchomienie aplikacji i testy automatyczne:** Aplikację uruchamia się poleceniem `python -m streamlit run app.py`, a pełny zestaw testów jednostkowych i integracyjnych poleceniem:
   ```bash
   python -m unittest discover -s tests -v
   ```
-  oraz skryptu wydajności (`scripts/benchmark_recommendation.py` — pełny pomiar niefunkcjonalny całego przepływu ma status `NOT RUN`).
-- **Ograniczenia i rozwój:** Odległości liczone są w linii prostej (prędkość `75 m/min = 4,5 km/h`); w przyszłości system można rozbudować o routing po sieci chodników (OSRM), dane o cenach najmu oraz rozkład jazdy komunikacji miejskiej.
+  Pomiar wydajności (`scripts/benchmark_recommendation.py`, `100` powtórzeń samego obliczenia rankingu) osiągnął medianę `16,0 ms` przy kryterium `<= 100 ms` (szczegóły w `results/lab7/benchmark.md`).
+- **Wariant awaryjny i rozwój:** W razie problemów ze środowiskiem podczas pokazu na żywo prezentacja opiera się na przygotowanych wcześniej wynikach testów (`python -m unittest discover -s tests`) i omówieniu architektury bez przerywania wystąpienia. Odległości liczone są w linii prostej (prędkość `75 m/min = 4,5 km/h`); w przyszłości system można rozbudować o routing po sieci chodników (OSRM), dane o cenach najmu oraz rozkład jazdy komunikacji miejskiej.
 
 ---
 
@@ -57,7 +57,7 @@
 2. **Skąd biorą się różnice między etykietą nazwy obszaru a polem `district`?**  
    Etykiety w `config/residential-areas.json` mają charakter orientacyjny i były weryfikowane przez odwrotne geokodowanie w OpenStreetMap (`./area-name-audit.md`), bez modyfikacji `id`, `district` i współrzędnych.
 3. **Jak działa eksport rankingu i jak wygląda kwestia pomiaru wydajności?**  
-   Aplikacja udostępnia przycisk **„Pobierz ranking TOP 3 (CSV)”** dla bieżącego wyniku rekomendacji, natomiast pełny pomiar niefunkcjonalny całego przepływu ma status `NOT RUN` (w repozytorium znajduje się skrypt benchmarkowy `scripts/benchmark_recommendation.py`).
+   Aplikacja udostępnia przycisk **„Pobierz ranking TOP 3 (CSV)”** dla bieżącego wyniku rekomendacji, natomiast pomiar wydajności samego obliczenia rankingu (`scripts/benchmark_recommendation.py`, `100` powtórzeń) dał medianę `16,0 ms` przy kryterium `<= 100 ms` (szczegóły w `results/lab7/benchmark.md`).
 
 ---
 

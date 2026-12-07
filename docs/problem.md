@@ -65,7 +65,7 @@ Aktualny podział ról i odpowiedzialności w zespole:
 
 | Osoba | Zakres odpowiedzialności |
 |---|---|
-| Dana Stadnyk | Interfejs użytkownika w Streamlit (`app.py`), wizualizacja wyników i mapy, eksport rankingu do CSV, przewodnik użytkownika (`docs/user-guide.md`) oraz scenariusz prezentacji (`docs/presentation.md`). |
+| Dana Stadnyk | Interfejs użytkownika w Streamlit (`app.py`), wizualizacja wyników i mapy, eksport rankingu do CSV, przewodnik użytkownika (`docs/user-guide.md`) oraz slajdy prezentacji. |
 | Valentyna Boksha | Pozyskanie danych, walidacja danych wejściowych (`scripts/data_validation.py`), testy (`docs/tests.md`, testy walidacji, żądań i punktacji) oraz przegląd architektury (`Issue #8`). |
 | Serhii Popovych | Silnik rekomendacji (`scripts/recommendation_engine.py`), przygotowanie danych i eksperymenty/benchmarki oraz integracja modułów. |
-| Paulina Michalska | Architektura systemu (`docs/architecture.md`), weryfikacja powtarzalności oraz dokumentacja (`docs/implementation.md`, `docs/report.md`, `README.md`). |
+| Paulina Michalska | Architektura systemu (`docs/architecture.md`), weryfikacja powtarzalności, scenariusz prezentacji (`docs/presentation.md`) oraz dokumentacja (`docs/implementation.md`, `docs/report.md`, `README.md`). |
