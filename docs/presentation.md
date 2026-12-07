@@ -68,12 +68,12 @@
 
 ## Wynik próby generalnej (Dry Run)
 
-Próba jeszcze się nie odbyła. Po próbie należy uzupełnić:
+Próba odbyła się w zespole (bez udziału osób z zewnątrz).
 
-- **Data próby:**
-- **Prezentowana wersja (tag / commit):**
-- **Środowisko (komputer, system, przeglądarka):**
-- **Łączny czas:**
-- **Uwagi (co najmniej jedna konkretna):**
-- **Wprowadzone poprawki:**
-- **Wynik ponownego sprawdzenia:**
+- **Data próby:** 07.12.2026
+- **Prezentowana wersja (tag / commit):** gałąź `main` (kod i dane jak w commicie `644292a`), slajdy z 07.12.2026. Tag wersji nie był jeszcze utworzony.
+- **Środowisko (komputer, system, przeglądarka):** Windows 11, Google Chrome
+- **Łączny czas:** ok. 30 minut, łącznie z ustalaniem podziału wypowiedzi w trakcie próby
+- **Uwagi (co najmniej jedna konkretna):** przed próbą nie było ustalone, kto omawia który slajd — podział wypowiedzi ustalano na bieżąco w trakcie próby.
+- **Wprowadzone poprawki:** ustalono, kto omawia które slajdy i w którym momencie następuje zmiana osoby mówiącej.
+- **Wynik ponownego sprawdzenia:** ponownej próby z nowym podziałem wypowiedzi nie przeprowadzono.
