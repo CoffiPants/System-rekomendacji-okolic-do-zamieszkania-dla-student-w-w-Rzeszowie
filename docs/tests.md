@@ -1,6 +1,6 @@
 # Testy — Laboratorium 7
 
-Autorka: Valentyna Boksha (dane i testowanie). Stan na 24.11.2026.
+Autorka: Valentyna Boksha (dane i testowanie). Stan na 07.12.2026.
 
 Statusy: **PASS** — sprawdzono, wynik zgodny z oczekiwanym; **FAIL** — sprawdzono, wynik niezgodny; **NOT RUN** — nie sprawdzano (z przyczyną).
 
@@ -8,7 +8,7 @@ Statusy: **PASS** — sprawdzono, wynik zgodny z oczekiwanym; **FAIL** — spraw
 
 | Element | Wartość |
 |---|---|
-| Gałąź | `main`, commit `b18e8c3` (po połączeniu PR #14–#26). Kod i dane są identyczne z commitem `c0eb6db`; PR #21–#24 zmieniają tylko dokumentację i dodają `results/lab7/`; PR #25 zmienia w `app.py` jeden komunikat (liczba pojedyncza „1 okolicę”) oraz dodaje slajdy; PR #22 i #26 zmieniają tylko dokumentację |
+| Gałąź | `main`, commit `f50c269` (po połączeniu PR #14–#31). Kod i dane są identyczne z commitem `644292a` (PR #25); PR #26–#31 zmieniają tylko dokumentację |
 | Commit kodu | Silnik i walidacja (`scripts/`) bez zmian od commita `52e802e`. `app.py` zmieniony w PR #20: eksport CSV i komunikat przy mniej niż trzech wynikach |
 | Dane | `data/processed/services.json` (500), `data/processed/universities.json` (28), `config/residential-areas.json` (25) — bez zmian od commita `1d9e312` |
 | Środowisko | Windows 11, Python 3.12.6, streamlit 1.67.0, folium 1.0.0, streamlit-folium 0.27.4 |
@@ -151,19 +151,19 @@ Przegląd fragmentu kodu, którego nie jestem autorką (zapisany także w opisie
 | R5 — uzasadnienie | spełnione częściowo; zgodność treści niesprawdzona | T15 (niepuste uzasadnienie), U05 | Zgodność treści uzasadnienia z punktacją: NOT RUN |
 | R6 — zakres projektu | spełnione | T01, T15 — ranking powstaje bez danych o cenach i ofertach | — |
 
-Statusy: spełnione / niespełnione / niesprawdzone. Dotyczą wersji `main` `b18e8c3` (kod i dane jak w `644292a`). `docs/report.md` podaje te same statusy.
+Statusy: spełnione / niespełnione / niesprawdzone. Dotyczą wersji `main` `f50c269` (kod i dane jak w `644292a`). `docs/report.md` podaje te same statusy.
 
 ## 6. Sprawdzenie dokumentacji
 
 | Dokument | Status | Uwagi |
 |---|---|---|
-| `docs/architecture.md` | sprawdzony | 8 niezgodności opisanych w Issue #8; wszystkie poprawione (commity `0aeab7e`, PR #18, `35f7518`). Komunikat błędu danych i dekorator buforowania w ADR poprawione w PR #24 |
-| `docs/report.md` | niezgodności | Układ zgodny z Lab 8; eksport, instrukcja, R6 i wkład zespołu poprawione w PR #24. Otwarte: w trzech miejscach pomiar niefunkcjonalny ma nadal status `NOT RUN` (wykonany w PR #23); rozdział 4 nazywa Weighted Scoring „wariantem bazowym”, a w Lab 4 wariantem bazowym była sama odległość do uczelni; skrypty KNN przypisano Serhiiowi, w historii jedyną autorką jest Dana; audyt gotowości podaje tag `lab8-demo` jako gotowy, choć wskazuje commit `35f7518` |
-| `docs/presentation.md` | niezgodności | Oba scenariusze demonstracji są wykonalne; eksport opisany poprawnie (PR #24). Otwarte: pomiar niefunkcjonalny ma nadal status `NOT RUN` (część 4 i pytanie 3). Sekcja „Wynik próby” została w PR #26 zastąpiona pustymi polami — próba jeszcze się nie odbyła |
+| `docs/architecture.md` | sprawdzony | 8 niezgodności opisanych w Issue #8; wszystkie poprawione (commity `0aeab7e`, PR #18, `35f7518`). Komunikat błędu danych i dekorator buforowania w ADR poprawione w PR #24; diagram przepływu danych (`check_data.py` nie jest warunkiem uruchomienia aplikacji) poprawiony w PR #31 |
+| `docs/report.md` | sprawdzony | Układ zgodny z Lab 8. W PR #31 poprawione: wynik pomiaru niefunkcjonalnego (mediana 16,0 ms, kryterium ≤ 100 ms), liczby porównania z KNN, wariant bazowy (sama odległość do uczelni), autorstwo skryptów KNN, polecenie testów. Otwarte: nazwa i commit taga wersji do prezentacji — do uzupełnienia na końcu |
+| `docs/presentation.md` | sprawdzony | Oba scenariusze demonstracji są wykonalne; eksport opisany poprawnie. W PR #31 dodane: polecenie uruchomienia aplikacji, wariant awaryjny i wynik pomiaru. Sekcja „Wynik próby” zawiera puste pola — próba jeszcze się nie odbyła |
 | `README.md` — instrukcja uruchomienia | PASS | 23.11.2026, Valentyna Boksha, wersja `52e802e`: instalacja z `requirements.txt`, uruchomienie aplikacji, testy. 24.11.2026, wersja `2c11561`: `git clone` do nowego pustego katalogu, nowe środowisko `.venv`, `python -m pip install -r requirements.txt` bez błędów, 51/51 testów PASS, aplikacja uruchomiona. Uwaga: w bardzo głęboko zagnieżdżonym katalogu instalacja nie powiodła się przez limit długości ścieżki w systemie Windows (pakiet `streamlit`); w katalogu o krótszej ścieżce przebiegła poprawnie |
 | `docs/user-guide.md` | PASS | Wersja po PR #25 (układ z Lab 7: dane wejściowe, kroki, interpretacja, komunikaty błędów). 24.11.2026, Valentyna Boksha (nie jest autorką instrukcji), `main` `644292a`, aplikacja uruchomiona z nowego katalogu i nowego środowiska. Wykonane: tabela parametrów (1.2), kroki 2.2–2.7 (uczelnia, budynek, limit, wagi, generowanie, zniknięcie wyników po zmianie ustawień, mapa, pobranie CSV), interpretacja (3), komunikaty z rozdziału 4: brak okolic (WSIiZ, 15 min) i mniej niż trzy okolice. Wynik: kroki wykonalne, opisy zgodne z ekranem. Znaleziona niezgodność: w punktach 1.2 i 2.2 pola były opisane bez nazw z ekranu („Budynek lub wydział” zamiast „Wybierz budynek / wydział”). Wprowadzona poprawka: w PR #27 dopisano w instrukcji dokładne nazwy pól z aplikacji („Wybierz uczelnię”, „Wybierz budynek / wydział”, „Maksymalny czas dojścia do uczelni”). Komunikat „Nie można wczytać danych projektu…” sprawdzony tylko automatycznie na uszkodzonej kopii danych (wersja `52e802e`). Wcześniejsze przejście (23–24.11, wersja `2c11561`) dotyczyło poprzedniego układu instrukcji |
-| `docs/problem.md` | sprawdzony | Podział ról i odwołanie do `docs/tests.md` poprawione w PR #24. Scenariusz prezentacji (`docs/presentation.md`) jest przypisany Danie, a w `docs/report.md` Paulinie |
-| `docs/implementation.md` | sprawdzony | Przepisany w PR #23: 51 testów, moduł walidacji, eksport CSV, sprawdzona wersja i osoba weryfikująca, ocena usprawnienia (przed/po), pomiar z warunkami. Otwarte: punkty 6.4 i 6.5 podają status `DATA_ERROR` dla błędu wczytania danych w aplikacji — aplikacja pokazuje komunikat z `load_engine()`; poprawka jest w gałęzi `serhii-lab7-lab6` (commit `f771de8`), jeszcze niepołączona |
+| `docs/problem.md` | sprawdzony | Podział ról i odwołanie do `docs/tests.md` poprawione w PR #24; autorstwo scenariusza i slajdów zgodne z `docs/report.md` (PR #31) |
+| `docs/implementation.md` | sprawdzony | Przepisany w PR #23: 51 testów, moduł walidacji, eksport CSV, sprawdzona wersja i osoba weryfikująca, ocena usprawnienia (przed/po), pomiar z warunkami. Opis błędu wczytania danych w aplikacji poprawiony w PR #30 |
 
 ## 7. Znane błędy i ograniczenia
 
@@ -175,7 +175,6 @@ Statusy: spełnione / niespełnione / niesprawdzone. Dotyczą wersji `main` `b18
 6. Pomiar niefunkcjonalny wykonano przy wysokim obciążeniu maszyny (średnia 7,40 na 10 rdzeni); podane czasy są górnym oszacowaniem (punkt 3).
 7. Testy interfejsu nie są zautomatyzowane w repozytorium.
 8. Plik danych ze znacznikiem BOM jest odrzucany przez aplikację, choć przechodzi `scripts/check_data.py` (punkt 4).
-9. `docs/report.md` i `docs/presentation.md` nadal podają pomiar niefunkcjonalny jako `NOT RUN`; slajd 10 w `presentation/slides.pptx` i `slides.pdf` również („Pełny benchmark: NOT RUN”).
+9. Slajd 10 w `presentation/slides.pptx` i `slides.pdf` podaje pomiar niefunkcjonalny jako „Pełny benchmark: NOT RUN”, choć pomiar został wykonany (punkt 3).
 10. `docs/experiment.md` (rozdziały 1–11) opisuje eksperyment niezgodny ze skryptami; zapisane `results/lab4/*.csv` mają nieaktualne nazwy obszarów.
-11. `docs/implementation.md`: status `DATA_ERROR` przy błędzie wczytania danych w aplikacji (punkt 6) — poprawka niepołączona.
-12. Spośród PR #1–#25 zapisany przegląd (review) innej osoby mają tylko PR #1 i PR #25 (stan dla PR #1–#26); przegląd kodu z punktu 4 jest zapisany w opisie PR #19.
+11. Spośród PR #1–#31 zapisany przegląd (review) innej osoby mają tylko PR #1 i PR #25; przegląd kodu z punktu 4 jest zapisany w opisie PR #19.
