@@ -29,7 +29,7 @@ Pełne wyjście skryptu: `results/lab7/benchmark-output.txt`.
 | Element | Wartość |
 |---|---|
 | Data | 24.11.2026 |
-| Commit badanego kodu | `ed0366c` (`main`); gałąź `serhii-lab7-lab6` bez zmian w silniku |
+| Commit badanego kodu | `2c11561` (`main`); gałąź `serhii-lab7-lab6` bez zmian w silniku |
 | Polecenie | `/opt/homebrew/bin/python3 scripts/benchmark_recommendation.py --repetitions 100` |
 | Sprzęt | Apple M1 Max, 10 rdzeni CPU, 32 GB RAM |
 | System | macOS 27.2.1, build 26B131 |
