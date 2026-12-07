@@ -70,7 +70,7 @@ Szczegóły analizy porównawczej metod oraz wyboru rozwiązania opisują [Ekspe
 ---
 
 ## 6. Użycie i odtworzenie
-- **Wersja prezentowana:** Aktualny stan gałęzi `main` po scaleniu PR #21 (`2c11561`), z tagiem wersji `lab8-demo` (do aktualizacji po zakończeniu ostatnich prac zgodnie ze [Scenariuszem prezentacji](./presentation.md)).
+- **Wersja prezentowana:** gałąź `main` oznaczona tagiem `lab8-demo` (zob. [Scenariusz prezentacji](./presentation.md)).
 - **Dokumentacja uruchomieniowa:** Instrukcja uruchomienia środowiska, skryptów i aplikacji Streamlit znajduje się w [README](../README.md), w [Przewodniku użytkownika](./user-guide.md) oraz w [Dokumentacji wdrożenia](./implementation.md).
 - **Uruchomienie testów:**
   ```bash
@@ -82,7 +82,7 @@ Szczegóły analizy porównawczej metod oraz wyboru rozwiązania opisują [Ekspe
 - **Odległość w linii prostej i stała prędkość marszu:** System liczy dystans w linii prostej (Haversine) od środka koła `500 m` i przyjmuje `4,5 km/h` (`75 m/min`), pomijając rzeczywistą sieć chodników, przejścia dla pieszych oraz bariery terenowe (np. rzekę Wisłok czy linie kolejowe).
 - **Uproszczona ocena usług i brak danych rynkowych:** Liczony jest najbliższy obiekt danej kategorii bez zagęszczenia usług, rozkładów jazdy komunikacji miejskiej ani aktualnych ofert i cen najmu.
 - **Orientacyjne etykiety obszarów i statyczne dane OSM:** Etykiety obszarów względem pola `district` mają charakter orientacyjny (`./area-name-audit.md`), a dane z Overpass API wymagają ręcznego odświeżenia skryptem `scripts/prepare_data.py`.
-- **Kierunki rozwoju:** Integracja z silnikiem wyznaczania tras pieszych (np. OSRM), uzupełnienie danych o ceny najmu i rozkłady jazdy, dodanie automatycznego testu zgodności treści `justification` z punktacją (`R5`), wykonanie uzgodnionego pomiaru niefunkcjonalnego oraz automatyzacja aktualizacji danych.
+- **Kierunki rozwoju:** Integracja z silnikiem wyznaczania tras pieszych (np. OSRM), uzupełnienie danych o ceny najmu i rozkłady jazdy, dodanie automatycznego testu zgodności treści `justification` z punktacją (`R5`) oraz automatyzacja aktualizacji danych.
 
 ---
 
@@ -92,10 +92,10 @@ Szczegóły analizy porównawczej metod oraz wyboru rozwiązania opisują [Ekspe
 
 | Osoba | Główne rezultaty i PR / pliki |
 |---|---|
-| **Paulina Michalska** | Weryfikacja powtarzalności przetwarzania danych (`scripts/verify_repeatability.py`), dokumentacja architektoniczna i projektowa (`./architecture.md`, `./decisions/001-storage.md`, `./implementation.md`, `./report.md`, `./presentation.md`, aktualizacje `./problem.md` i `../README.md`) — m.in. PR #11, #14, #18. |
-| **Serhii Popovych** | Przetwarzanie danych (`scripts/prepare_data.py`), silnik rekomendacji (`scripts/recommendation_engine.py`), testy silnika (`tests/test_recommendation_engine.py`), porównanie metod (`scripts/compare_methods.py`), współautorstwo `./implementation.md` oraz audyt nazw obszarów (`./area-name-audit.md`) — m.in. PR #16. |
-| **Dana Stadnyk** | Skrypty kontroli i audytu danych (`scripts/check_data.py`, `scripts/audit_data.py`), benchmark rekomendacji (`scripts/benchmark_recommendation.py`), skrypty KNN i benchmark (`scripts/knn_recommender.py`, `scripts/compare_knn_weighted.py`, `scripts/benchmark_knn_weighted.py`) oraz większość `./experiment.md`, interfejs użytkownika w Streamlit (`../app.py`, `../.streamlit/config.toml`) z eksportem rankingu TOP 3 do CSV, [Przewodnik użytkownika](./user-guide.md) oraz współautorstwo `./implementation.md` — m.in. PR #20. |
-| **Valentyna Boksha** | Pozyskanie danych z Overpass API (Lab 1–3, `../data/processed/services.json`, `../data/processed/universities.json`, `./problem.md`, `./data.md`), walidacja i testy (`scripts/data_validation.py`, `tests/test_data_validation.py`, `tests/test_request_validation.py`, `tests/test_weight_scoring.py`, `./tests.md`), przegląd architektury (`Issue #8`) oraz przegląd kodu — m.in. PR #15, #17, #19, #21. |
+| **Paulina Michalska** | Weryfikacja powtarzalności przetwarzania danych (`scripts/verify_repeatability.py`), architektura systemu (`./architecture.md`, `./decisions/001-storage.md`) oraz dokumentacja (`./report.md`, `./presentation.md`, aktualizacje `./problem.md` i `../README.md`) — PR #3, #4, #11, #12, #14, #18, #24, #31. |
+| **Serhii Popovych** | Przetwarzanie danych (`scripts/prepare_data.py`), silnik rekomendacji (`scripts/recommendation_engine.py`), testy silnika (`tests/test_recommendation_engine.py`), porównanie metod (`scripts/compare_methods.py`), pomiar wydajności (`../results/lab7/benchmark.md`, PR #23), współautorstwo `./implementation.md` oraz audyt nazw obszarów (`./area-name-audit.md`) — PR #16, #23, #30. |
+| **Dana Stadnyk** | Skrypty kontroli i audytu danych (`scripts/check_data.py`, `scripts/audit_data.py`), benchmark rekomendacji (`scripts/benchmark_recommendation.py`), skrypty KNN i benchmark (`scripts/knn_recommender.py`, `scripts/compare_knn_weighted.py`, `scripts/benchmark_knn_weighted.py`) oraz większość `./experiment.md`, interfejs użytkownika w Streamlit (`../app.py`, `../.streamlit/config.toml`) z eksportem rankingu TOP 3 do CSV, [Przewodnik użytkownika](./user-guide.md) oraz współautorstwo `./implementation.md` — PR #2, #13, #20, #25. |
+| **Valentyna Boksha** | Pozyskanie danych z Overpass API (Lab 1–3, `../data/processed/services.json`, `../data/processed/universities.json`, `./problem.md`, `./data.md`), slajdy prezentacji (`../presentation/`), walidacja i testy (`scripts/data_validation.py`, `tests/test_data_validation.py`, `tests/test_request_validation.py`, `tests/test_weight_scoring.py`, `./tests.md`), przegląd architektury (`Issue #8`) oraz przegląd kodu — PR #15, #17, #19, #21, #22, #27, #32, #33. |
 
 Potwierdzeniem działania całości na prezentowanej wersji jest uruchomienie `python -m unittest discover -s tests -v` — `51/51 PASS` na gałęzi `main` (w tym `44` testy z zakresu walidacji, żądań i punktacji wag).
 
@@ -103,15 +103,15 @@ Potwierdzeniem działania całości na prezentowanej wersji jest uruchomienie `p
 
 | Element gotowości | Stan | Uwagi |
 |---|---|---|
-| Układ 8 rozdziałów raportu końcowego i linki względne | Gotowe | Zrealizowane w `./report.md` (z uzupełnieniem pomiaru po stronie Serhiego w kolejnym etapie). |
+| Układ 8 rozdziałów raportu końcowego i linki względne | Gotowe | Zrealizowane w `./report.md`. |
 | Trzy główne stwierdzenia (dowód + granica wnioskowania) | Gotowe | Ujęte w rozdziale 1 `./report.md`. |
 | Weryfikacja wymagań R1–R6 zgodna z `./tests.md` | Gotowe | R1–R4 i R6 spełnione; R5 częściowo (`justification` bez testu zgodności z punktacją). |
 | Testy automatyczne na gałęzi `main` | Gotowe | `51/51 PASS` (`python -m unittest discover -s tests`). |
 | Eksport wyników rankingu do CSV i instrukcja użytkownika | Gotowe | Przycisk eksportu CSV w `../app.py` oraz `./user-guide.md` dodane w PR #20. |
-| Scenariusz prezentacji i tag wersji końcowej | do zrobienia | `./presentation.md` uzupełniany; nowy tag `lab8-demo` do utworzenia na samym końcu. |
+| Scenariusz prezentacji i tag wersji końcowej | Gotowe | Scenariusz i wynik próby w `./presentation.md`; tag `lab8-demo`. |
 
 ### Źródła danych i licencje
-- **OpenStreetMap Contributors** — *OpenStreetMap (Rzeszów, dane pobierane przez Overpass API)*, [https://www.openstreetmap.org/](https://www.openstreetmap.org/), dostęp: 2026-11; licencja: **Open Database License (ODbL)** (`© OpenStreetMap contributors`).
+- **OpenStreetMap Contributors** — *OpenStreetMap (Rzeszów, dane pobierane przez Overpass API)*, [https://www.openstreetmap.org/](https://www.openstreetmap.org/), dostęp: 2026-10-20; licencja: **Open Database License (ODbL)** (`© OpenStreetMap contributors`).
 - **Streamlit** — *Streamlit Documentation*, [https://docs.streamlit.io/](https://docs.streamlit.io/), dostęp: 2026-11.
 - **Folium** — *Folium Documentation*, [https://python-visualization.github.io/folium/](https://python-visualization.github.io/folium/), dostęp: 2026-11.
 - **Metody analityczne i obliczanie odległości** — *Weighted scoring* (wielokryterialna średnia ważona znormalizowanych ocen `0–100`), *k-nearest neighbors (KNN)* w eksperymencie Lab 4 (`./experiment.md`) oraz formuła *Haversine* dla odległości sferycznej w linii prostej.

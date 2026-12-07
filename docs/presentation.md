@@ -1,6 +1,6 @@
 # Scenariusz prezentacji i demonstracji systemu (Demo Script)
 
-**Czas trwania prezentacji:** ok. 7–10 minut  
+**Czas trwania prezentacji:** ok. 7–10 minut (próba generalna z ustalaniem podziału ról trwała ok. 30 min)
 **Cel:** Przedstawienie problemu, architektury, działania aplikacji na żywo oraz wniosków z testów i eksperymentów.
 
 ---
@@ -63,7 +63,7 @@
 
 ## Plan próby generalnej
 
-- **Planowana kolejność wystąpień:** Paulina (części 1–2) → Dana / Serhii (część 3: scenariusz standardowy + przypadek `WSIiZ, Sucharskiego 2` z limitem `15 min`) → Valentyna / Paulina (część 4 i pytania).
+- **Planowana kolejność wystąpień (podział slajdów 1–11 ustalony na próbie):** slajdy 1–3 i 11 — Valentyna (tytuł, problem, dane, wkład zespołu), slajdy 4–5 — Serhii (eksperymenty, wybór metody, Weighted Scoring), slajdy 6, 9–10 — Paulina (architektura, testy i wymagania, wnioski i ograniczenia), slajdy 7–8 — Dana (interfejs, ranking, mapa i eksport CSV + pokaz na żywo).
 - **Na co zwrócić uwagę:** formularz ma tylko limity 15 / 30 / 45 min lub brak limitu — nie próbować ustawiać innych wartości (np. 1 lub 5 min).
 
 ## Wynik próby generalnej (Dry Run)
