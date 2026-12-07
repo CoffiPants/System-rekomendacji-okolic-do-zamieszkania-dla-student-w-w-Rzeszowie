@@ -115,6 +115,3 @@ Potwierdzeniem działania całości na prezentowanej wersji jest uruchomienie `p
 - **Streamlit** — *Streamlit Documentation*, [https://docs.streamlit.io/](https://docs.streamlit.io/), dostęp: 2026-11.
 - **Folium** — *Folium Documentation*, [https://python-visualization.github.io/folium/](https://python-visualization.github.io/folium/), dostęp: 2026-11.
 - **Metody analityczne i obliczanie odległości** — *Weighted scoring* (wielokryterialna średnia ważona znormalizowanych ocen `0–100`), *k-nearest neighbors (KNN)* w eksperymencie Lab 4 (`./experiment.md`) oraz formuła *Haversine* dla odległości sferycznej w linii prostej.
-
-### Wykorzystanie narzędzi AI
-Podczas prac nad dokumentacją, kodem i testami wykorzystywano asystentów AI (m.in. asystent konwersacyjny AI do porządkowania treści, sprawdzania spójności opisów oraz wsparcia przy pisaniu i przeglądzie dokumentacji i kodu). Wszystkie zmiany były weryfikowane przez zespół na podstawie kodu, danych wejściowych oraz wyników testów automatycznych i ręcznych.
