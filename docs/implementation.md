@@ -256,7 +256,7 @@ Testy są podzielone na cztery pliki:
 - `tests/test_request_validation.py` – pola i typy żądania, dozwolone limity 15/30/45/brak, wagi 1–3, `NaN` i `inf`, test integracyjny dla 28 lokalizacji × 4 limity oraz determinizm;
 - `tests/test_weight_scoring.py` – oceny cząstkowe i końcowe dla siedmiu zestawów wag, ręcznie policzone oczekiwania, próg punktacji.
 
-**Wynik: 51/51 PASS** (`Ran 51 tests in 1.952s`, `OK`), Python 3.15.2, commit `ed0366c`. Zakres i dziennik uruchomień opisuje `docs/tests.md` (punkty 2.1 i 4).
+**Wynik: 51/51 PASS** (`Ran 51 tests in 1.952s`, `OK`), Python 3.15.2, commit `2c11561`. Zakres i dziennik uruchomień opisuje `docs/tests.md` (punkty 2.1 i 4).
 
 ### 6.2. Pomiar wydajności
 
@@ -283,9 +283,9 @@ Warunki: Apple M1 Max (10 rdzeni, 32 GB), macOS 27.2.1, Python 3.15.2, obciąże
 
 | Element | Wartość |
 |---|---|
-| Sprawdzona wersja | `main` `653393e` (PR #21); pomiar Lab 7 na `ed0366c` |
+| Sprawdzona wersja | `main` `c0eb6db` (PR #21); pomiar Lab 7 na `2c11561` |
 | Osoba weryfikująca | Valentyna Boksha |
-| Zakres weryfikacji | 51/51 testów (`653393e`), ręczne sprawdzenie interfejsu (`0df4f8b`), przegląd kodu w Issue #8 i `docs/tests.md` (punkt 4) |
+| Zakres weryfikacji | 51/51 testów (`c0eb6db`), ręczne sprawdzenie interfejsu (`52e802e`), przegląd kodu w Issue #8 i `docs/tests.md` (punkt 4) |
 | Autor pomiaru i tego dokumentu | Serhii Popovych |
 
 Zmiany z tego PR (pomiar Lab 7, poprawki dokumentacji) wymagają zatwierdzenia przez drugą osobę w PR.
@@ -294,7 +294,7 @@ Zmiany z tego PR (pomiar Lab 7, poprawki dokumentacji) wymagają zatwierdzenia p
 
 Porównanie stanu przed walidacją i po jej dodaniu. Dane pochodzą z `docs/tests.md` (dziennik uruchomień i punkt 4).
 
-| Przypadek | Przed (`1d9e312` + nowe testy) | Po (`0df4f8b`, obecnie `ed0366c`) |
+| Przypadek | Przed (`1d9e312` + nowe testy) | Po (`52e802e`, obecnie `2c11561`) |
 |---|---|---|
 | Powtórzony `id` | przyjmowany | odrzucany przez `validate_documents()` |
 | Dokument `[]` zamiast obiektu | `AttributeError`, aplikacja bez komunikatu | `DataValidationError`; aplikacja pokazuje komunikat o błędzie danych, API zwraca `DATA_ERROR` |
